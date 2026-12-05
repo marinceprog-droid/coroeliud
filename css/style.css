@@ -719,3 +719,29 @@ audio {
     object-fit: contain;
   }
 }
+
+@media (max-width: 650px) {
+  .logo-izq,
+  .logo-der {
+    top: 8px;
+    width: 48px;
+    height: 65px;
+    object-fit: contain;
+  }
+
+  h1 {
+    margin: 82px 40px 12px;
+    font-size: clamp(28px, 9vw, 38px);
+    line-height: 1.1;
+  }
+
+  h2 {
+    margin: 10px 8px;
+    font-size: clamp(21px, 6vw, 28px);
+    line-height: 1.2;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
