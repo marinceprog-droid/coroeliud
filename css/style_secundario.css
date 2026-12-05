@@ -1,0 +1,747 @@
+/* Importaremos las diversas tipografias que utilizaremos para que no se confunda detro del html */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Sacramento&family=UnifrakturMaguntia&display=swap');
+
+
+/* Comenzamos a definir todo como el body va a ir todo estructurado y como se vera dentro del html */
+
+body {
+    background: url("../fondo/f4.jpe") center center / cover no-repeat fixed;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Dimenciones en el logotipo izquiero */
+.logo-izq {
+    position: absolute;
+    top: 40px;
+    left: 25px;
+    width: 360px;
+    height: 440px;
+    object-fit: contain;
+}
+
+/* Dimenciones en el logotipo derecho */
+.logo-der {
+    position: absolute;
+    top: 40px;
+    right: 25px;
+    width: 360px;
+    height: 440px;
+    object-fit: contain;
+}
+
+/* Titulo general tendra solo una tipografia */
+h1 {
+    font-family: 'UnifrakturMaguntia', cursive;
+    font-size: 90px;
+    color: #000000;
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+/* Frase del coro tendra otro tipo de tipografia para diferenciarlos */
+h2 {
+    font-family: 'Sacramento', cursive;
+    text-align: center;
+    font-size: 45px;
+    color: #000000;
+    margin-top: 20px;
+}
+
+h3 {
+    font-family: 'Dancing Script', cursive;
+    text-align: center;
+    font-size: 40px;
+    color: #000000;
+    margin-top: 15px;  
+}
+
+/* Carrusel o slider de bienvenida */
+.carrusel {
+    position: relative;
+    width: 90%;
+    max-width: 1100px;
+    height: 350px;
+    margin: 60px auto;
+    background-color: rgba(190, 190, 190, 0.90);
+    border: 3px solid white;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+/* Targetas */
+.tarjeta {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 30px 8%;
+    gap: 40px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.6s ease;
+}
+
+.tarjeta.activa {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Descripcion para el carrusel/slider*/
+.contenido {
+    width: 60%;
+    padding: 20px;
+    background-color: rgba(90, 90, 90, 0.65);
+    border: 2px solid white;
+    border-radius: 22px;
+    color: white;
+}
+
+.contenido h2 {
+    font-size: 28px;
+    color: #d7c58b;
+    text-align: center;
+}
+
+.contenido p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+/* IMÁGENES */
+.tarjeta img {
+    width: 230px;
+    height: 230px;
+    object-fit: contain;
+    border: 2px solid white;
+    border-radius: 18px;
+}
+
+/* Boton para en slider */
+.boton {
+    display: inline-block;
+    padding: 9px 18px;
+    border: 2px solid white;
+    border-radius: 25px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background-color: white;
+    color: #555;
+}
+
+/* indica como seran las posisciones dentro del sitio */
+.indicadores {
+    position: absolute;
+    bottom: 12px;
+    right: 20px;
+    display: flex;
+    gap: 8px;
+    z-index: 5;
+}
+
+.punto {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    border: 2px solid white;
+    background-color: #888;
+    cursor: pointer;
+}
+
+.punto.activo {
+    background-color: black;
+}
+
+/* Adaptativo para el celular que es como objetivo realizar eso*/
+@media (max-width: 650px) {
+
+    .carrusel {
+        height: 460px;
+    }
+
+    .tarjeta {
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+        padding: 15px 10px 40px;
+    }
+
+    .contenido {
+        width: 85%;
+        padding: 12px;
+    }
+
+    .contenido h2 {
+        font-size: 21px;
+    }
+
+    .contenido p {
+        font-size: 20px;
+    }
+
+    .tarjeta img {
+        width: 110px;
+        height: 110px;
+    }
+}
+
+/* Aqui le ponemos estilos a la lista*/
+.lista-historia {
+    width: 85%;
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 35px 50px;
+    background: rgba(230, 220, 195, 0.90);
+    border: 3px solid #B9A77F;
+    border-radius: 20px;
+    color: #333;
+    font-family: 'Dancing Script', cursive;
+    font-size: 23px;
+    line-height: 1.7;
+}
+
+.lista-historia li {
+    margin-bottom: 18px;
+}
+
+@media (max-width: 650px) {
+    .lista-historia {
+        width: 90%;
+        padding: 20px;
+        font-size: 19px;
+    }
+}
+ /* Aquí pondremos la parte de la descripcion arriba de la lista...*/
+.globo {
+  position: relative;
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 24px;
+  background: #fffdf8;
+  border: 2px solid #c69b5b;
+  border-radius: 24px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.globo::after {
+  content: "";
+  position: absolute;
+  bottom: -14px;
+  left: 50px;
+  width: 24px;
+  height: 24px;
+  background: #fffdf8;
+  border-right: 2px solid #c69b5b;
+  border-bottom: 2px solid #c69b5b;
+  transform: rotate(45deg);
+}
+
+.globo h3 {
+  margin: 0 0 12px;
+  color: #704214;
+  font-size: 1.3rem;
+  line-height: 1.5;
+}
+
+.globo p {
+  margin: 0;
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.marco {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 950px;
+  margin: 20px auto;
+  padding: 28px;
+  background: #c9c6c2;
+  border: 2px solid white;
+  border-radius: 24px;
+}
+
+.informacion {
+  flex: 1;
+  padding: 22px;
+  color: white;
+  background: #858585;
+  border: 2px solid white;
+  border-radius: 22px;
+}
+
+.informacion h3 {
+  color: #f1dc89;
+  text-align: center;
+}
+
+.informacion p {
+  line-height: 1.6;
+}
+
+.informacion a {
+  display: inline-block;
+  padding: 10px 16px;
+  color: white;
+  text-decoration: none;
+  border: 2px solid white;
+  border-radius: 24px;
+}
+
+.imagen-ovalada {
+  width: 200px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 70%;
+}
+
+@media (max-width: 600px) {
+  .marco {
+    flex-direction: column;
+  }
+}
+
+.lista-personas {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: min(90%, 1000px);
+  margin: 0 auto; /* Centra la lista */
+}
+
+.persona {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 24px;
+  background: #c9c6c2;
+  border: 2px solid white;
+  border-radius: 20px;
+}
+
+.informacion {
+  flex: 1;
+  padding: 20px;
+  color: white;
+  background: #858585;
+  border-radius: 20px;
+}
+
+.persona img {
+  width: 220px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+audio {
+  width: 100%;
+  margin-top: 12px;
+}
+
+@media (max-width: 650px) {
+  .persona {
+    flex-direction: column;
+  }
+}
+.fila-multimedia {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+}
+
+.fila-multimedia img {
+  max-width: 300px;
+  height: auto;
+}
+
+.fila-multimedia audio {
+  width: 300px;
+}
+
+.videos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.tarjeta-video {
+  flex: 1 1 280px;
+  max-width: 360px;
+  padding: 20px;
+  color: white;
+  background: #add8e6;
+  border: 2px solid white;
+  border-radius: 22px;
+}
+
+.tarjeta-video h2 {
+  margin-top: 0;
+  text-align: center;
+  font-size: 1.4rem;
+}
+
+.tarjeta-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+.texto-instrumentos {
+  flex: 1;
+  text-align: center;
+  color: #704214;
+}
+
+.texto-instrumentos h2 {
+  margin-bottom: 8px;
+}
+
+.texto-instrumentos p {
+  margin-top: 0;
+}
+.boton-archivo {
+  display: inline-block;
+  padding: 10px 18px;
+  color: white;
+  background-color: #80552b;
+  border: 2px solid #80552b;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.boton-archivo:hover {
+  background-color: #5f3d1d;
+}
+
+.marquesina-coro {
+  width: min(900px, 90%);
+  margin: 40px auto;
+  text-align: center;
+}
+.ventana-eventos {
+  position: relative;
+  width: min(900px, 95%);
+  aspect-ratio: 16 / 9;
+  margin: 20px auto;
+  overflow: hidden;
+  perspective: 1600px;
+  background: #d0ccc7;
+  border: 2px solid white;
+  border-radius: 18px;
+  box-sizing: border-box;
+}
+
+.evento-coro img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.pista-eventos {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.evento-coro {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: #f5ead4;
+  border-radius: 16px;
+  box-sizing: border-box;
+  opacity: 0;
+  visibility: hidden;
+  transform-origin: left center;
+  backface-visibility: hidden;
+}
+
+.evento-coro.activo {
+  opacity: 1;
+  visibility: visible;
+  z-index: 2;
+}
+
+
+
+.evento-coro.girar-siguiente {
+  z-index: 3;
+  animation: pasarSiguiente 0.7s ease-in forwards;
+}
+
+.evento-coro.girar-anterior {
+  z-index: 3;
+  animation: pasarAnterior 0.7s ease-out forwards;
+}
+
+@keyframes pasarSiguiente {
+  from {
+    transform: rotateY(0);
+  }
+
+  to {
+    transform: rotateY(-180deg);
+  }
+}
+
+@keyframes pasarAnterior {
+  from {
+    transform: rotateY(-180deg);
+  }
+
+  to {
+    transform: rotateY(0);
+  }
+}
+
+.navegacion-tiempo {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.flecha-coro {
+  width: 48px;
+  height: 48px;
+  color: white;
+  background: #704214;
+  border: 2px solid white;
+  border-radius: 50%;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.flecha-coro:hover {
+  background: #a1743d;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .evento-coro.girar-siguiente,
+  .evento-coro.girar-anterior {
+    animation-duration: 0.01ms;
+  }
+}
+.pie-pagina {
+  margin-top: 50px;
+  padding: 25px 15px;
+  text-align: center;
+  color: white;
+  background: #FFFFF0;
+  border-top: 4px solid #c69b5b;
+}
+.pergamino {
+  width: min(800px, 90%);
+  min-height: 300px;
+  margin: 30px auto;
+  padding: 80px 100px;
+  box-sizing: border-box;
+
+  background-image: url("../image/per.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
+
+  color: #4b2b12;
+  font-family: Georgia, serif;
+  line-height: 1.7;
+}
+
+.pergamino p {
+  margin: 0 0 16px;
+}
+
+@media (max-width: 600px) {
+  .pergamino {
+    padding: 55px 35px;
+  }
+}
+.evento-coro img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .ventana-eventos {
+    width: 95%;
+    aspect-ratio: 4 / 3;
+  }
+
+  .evento-coro {
+    padding: 10px;
+  }
+
+  .evento-coro img {
+    max-width: 100%;
+    max-height: 100%;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+
+@media (max-width: 650px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Logos del encabezado */
+  .logo-izq,
+  .logo-der {
+    position: absolute;
+    top: 8px;
+    width: 65px;
+    height: 80px;
+  }
+
+  .logo-izq {
+    left: 6px;
+  }
+
+  .logo-der {
+    right: 6px;
+  }
+
+  h1 {
+    margin-top: 100px;
+    font-size: clamp(28px, 8vw, 42px);
+  }
+
+  h2 {
+    font-size: clamp(23px, 6vw, 32px);
+  }
+
+  h3 {
+    font-size: clamp(21px, 5vw, 28px);
+  }
+
+  /* Tarjetas y globos */
+  .globo,
+  .marco,
+  .persona,
+  .tarjeta-video {
+    width: calc(100% - 24px);
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 16px;
+  }
+
+  .lista-historia,
+  .pergamino {
+    width: calc(100% - 24px);
+    max-width: 100%;
+    margin: 24px auto;
+    padding: 22px 18px;
+  }
+
+  .marco,
+  .persona {
+    flex-direction: column;
+  }
+
+  .imagen-ovalada,
+  .persona img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Fila de imágenes, texto y audio */
+  .fila-multimedia {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px;
+  }
+
+  .fila-multimedia > img {
+    width: min(25vw, 100px) !important;
+    height: auto !important;
+  }
+
+  .fila-multimedia audio {
+    width: min(100%, 300px);
+  }
+
+  .texto-instrumentos {
+    flex-basis: 100%;
+  }
+
+  /* Videos */
+  .videos {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tarjeta-video {
+    flex: 1 1 100%;
+  }
+
+  /* Marco de las fotos del libro */
+  .ventana-eventos {
+    width: calc(100% - 24px);
+    height: 65vh;
+    min-height: 280px;
+    aspect-ratio: auto;
+  }
+
+  .evento-coro {
+    padding: 10px;
+  }
+
+  .evento-coro img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+@media (max-width: 650px) {
+  .logo-izq,
+  .logo-der {
+    top: 8px;
+    width: 48px;
+    height: 65px;
+    object-fit: contain;
+  }
+
+  h1 {
+    margin: 82px 40px 12px;
+    font-size: clamp(28px, 9vw, 38px);
+    line-height: 1.1;
+  }
+
+  h2 {
+    margin: 10px 8px;
+    font-size: clamp(21px, 6vw, 28px);
+    line-height: 1.2;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
