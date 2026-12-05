@@ -599,3 +599,123 @@ audio {
     max-height: 100%;
   }
 }
+* {
+  box-sizing: border-box;
+}
+
+@media (max-width: 650px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Logos del encabezado */
+  .logo-izq,
+  .logo-der {
+    position: absolute;
+    top: 8px;
+    width: 65px;
+    height: 80px;
+  }
+
+  .logo-izq {
+    left: 6px;
+  }
+
+  .logo-der {
+    right: 6px;
+  }
+
+  h1 {
+    margin-top: 100px;
+    font-size: clamp(28px, 8vw, 42px);
+  }
+
+  h2 {
+    font-size: clamp(23px, 6vw, 32px);
+  }
+
+  h3 {
+    font-size: clamp(21px, 5vw, 28px);
+  }
+
+  /* Tarjetas y globos */
+  .globo,
+  .marco,
+  .persona,
+  .tarjeta-video {
+    width: calc(100% - 24px);
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 16px;
+  }
+
+  .lista-historia,
+  .pergamino {
+    width: calc(100% - 24px);
+    max-width: 100%;
+    margin: 24px auto;
+    padding: 22px 18px;
+  }
+
+  .marco,
+  .persona {
+    flex-direction: column;
+  }
+
+  .imagen-ovalada,
+  .persona img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Fila de imágenes, texto y audio */
+  .fila-multimedia {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px;
+  }
+
+  .fila-multimedia > img {
+    width: min(25vw, 100px) !important;
+    height: auto !important;
+  }
+
+  .fila-multimedia audio {
+    width: min(100%, 300px);
+  }
+
+  .texto-instrumentos {
+    flex-basis: 100%;
+  }
+
+  /* Videos */
+  .videos {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tarjeta-video {
+    flex: 1 1 100%;
+  }
+
+  /* Marco de las fotos del libro */
+  .ventana-eventos {
+    width: calc(100% - 24px);
+    height: 65vh;
+    min-height: 280px;
+    aspect-ratio: auto;
+  }
+
+  .evento-coro {
+    padding: 10px;
+  }
+
+  .evento-coro img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+  }
+}
