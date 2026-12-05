@@ -531,3 +531,27 @@ marquee img {
     animation-duration: 0.01ms;
   }
 }
+
+@media (max-width: 650px) {
+  img[align="LEFT"],
+  img[align="RIGHT"] {
+    float: none !important;
+    display: block;
+    width: min(70vw, 220px) !important;
+    height: auto !important;
+    margin: 12px auto !important;
+  }
+
+  .globo,
+  .pergamino,
+  .lista-historia,
+  .marquesina-coro,
+  .fila-multimedia,
+  .videos {
+    clear: both;
+  }
+
+  body > br {
+    display: none;
+  }
+}
