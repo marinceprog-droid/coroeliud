@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Sacramento&family=UnifrakturMaguntia&display=swap');
+
+/* ESTILO GENERAL */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f5eee5, #e6d5c3);
+    margin: 0;
+    padding: 30px 15px;
+    color: #4b3325;
+}
+
+/* Titulo general tendra solo una tipografia */
+h1 {
+    font-family: 'UnifrakturMaguntia', cursive;
+    font-size: 90px;
+    color: #000000;
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+/* Frase del coro tendra otro tipo de tipografia para diferenciarlos */
+h2 {
+    font-family: 'Sacramento', cursive;
+    text-align: center;
+    font-size: 45px;
+    color: #000000;
+    margin-top: 20px;
+}
+
+h3 {
+    font-family: 'Dancing Script', cursive;
+    text-align: center;
+    font-size: 40px;
+    color: #000000;
+    margin-top: 15px;  
+}
+/* FORMULARIOS */
+form {
+    background-color: #fffaf5;
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(75, 51, 37, 0.15);
+    border: 1px solid #dfc9b4;
+}
+
+/* ETIQUETAS */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #68452f;
+}
+
+/* CAMPOS */
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #cbb49d;
+    border-radius: 9px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* EFECTO AL SELECCIONAR */
+input:focus, select:focus, textarea:focus {
+    border-color: #98734c;
+    box-shadow: 0 0 6px rgba(152, 115, 76, 0.3);
+}
+
+/* BOTONES */
+button, input[type="submit"] {
+    background-color: #68452f;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover, input[type="submit"]:hover {
+    background-color: #98734c;
+    transform: translateY(-2px);
+}
+
+/* TABLAS */
+table {
+    width: 90%;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background: #fffaf5;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #68452f;
+    color: white;
+    padding: 14px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #e5d5c6;
+}
+
+tr:hover {
+    background-color: #f3e7da;
+}
+
+/* ENLACES */
+a {
+    color: #68452f;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #98734c;
+}
+
+
+/* Logo del coro en los formularios */
+.contenedor-logo {
+    position: absolute;
+    bottom: 20px;
+    left: 80px;
+    width: 280px;
+    text-align: center;
+}
+
+.contenedor-logo img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+/* FORMULARIO */
+form {
+    margin-left: 360px;
+    margin-right: 40px;
+}
+
+/*Formularios es estilos y menus principal*/
+.menu-formularios {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px auto;
+    width: 85%;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #5b3925;
+    color: white;
+    text-decoration: none;
+    padding: 18px 25px;
+    border-radius: 12px;
+    font-size: 18px;
+    text-align: center;
+    min-width: 180px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #98734c;
+    transform: scale(1.05);
+}
