@@ -1,227 +1,165 @@
-/* Importaremos las diversas tipografias que utilizaremos para que no se confunda detro del html */
 @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Sacramento&family=UnifrakturMaguntia&display=swap');
 
-
-/* Comenzamos a definir todo como el body va a ir todo estructurado y como se vera dentro del html */
+* {
+  box-sizing: border-box;
+}
 
 body {
-    background: url("../fondo/f4.jpe") center center / cover no-repeat fixed;
-    font-family: 'Times New Roman', Times, serif;
-    margin: 0;
-    padding: 0;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background: url("../fondo/f4.jpe") center center / cover no-repeat fixed;
+  font-family: "Times New Roman", Times, serif;
 }
 
-/* Dimenciones en el logotipo izquiero */
-.logo-izq {
-    position: absolute;
-    top: 40px;
-    left: 25px;
-    width: 360px;
-    height: 440px;
-    object-fit: contain;
+img,
+video {
+  max-width: 100%;
 }
 
-/* Dimenciones en el logotipo derecho */
+/* Logos del encabezado */
+.logo-izq,
 .logo-der {
-    position: absolute;
-    top: 40px;
-    right: 25px;
-    width: 360px;
-    height: 440px;
-    object-fit: contain;
+  position: absolute;
+  top: 40px;
+  width: 360px;
+  height: 440px;
+  object-fit: contain;
 }
 
-/* Titulo general tendra solo una tipografia */
+.logo-izq {
+  left: 25px;
+}
+
+.logo-der {
+  right: 25px;
+}
+
+/* Títulos */
 h1 {
-    font-family: 'UnifrakturMaguntia', cursive;
-    font-size: 90px;
-    color: #000000;
-    text-align: center;
-    margin-top: 25px;
-    margin-bottom: 30px;
+  margin: 25px 10px 30px;
+  color: #000;
+  font-family: "UnifrakturMaguntia", cursive;
+  font-size: 90px;
+  text-align: center;
 }
 
-/* Frase del coro tendra otro tipo de tipografia para diferenciarlos */
 h2 {
-    font-family: 'Sacramento', cursive;
-    text-align: center;
-    font-size: 45px;
-    color: #000000;
-    margin-top: 20px;
+  margin: 20px 10px;
+  color: #000;
+  font-family: "Sacramento", cursive;
+  font-size: 45px;
+  text-align: center;
 }
 
 h3 {
-    font-family: 'Dancing Script', cursive;
-    text-align: center;
-    font-size: 40px;
-    color: #000000;
-    margin-top: 15px;  
+  margin-top: 15px;
+  color: #000;
+  font-family: "Dancing Script", cursive;
+  font-size: 40px;
+  text-align: center;
 }
 
-/* Carrusel o slider de bienvenida */
+/* Carrusel de bienvenida */
 .carrusel {
-    position: relative;
-    width: 90%;
-    max-width: 1100px;
-    height: 350px;
-    margin: 60px auto;
-    background-color: rgba(190, 190, 190, 0.90);
-    border: 3px solid white;
-    border-radius: 25px;
-    overflow: hidden;
+  position: relative;
+  width: 90%;
+  max-width: 1100px;
+  height: 350px;
+  margin: 60px auto;
+  overflow: hidden;
+  background: rgba(190, 190, 190, 0.9);
+  border: 3px solid white;
+  border-radius: 25px;
 }
 
-/* Targetas */
 .tarjeta {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
-    padding: 30px 8%;
-    gap: 40px;
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.6s ease;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 40px;
+  padding: 30px 8%;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.6s ease;
 }
 
 .tarjeta.activa {
-    opacity: 1;
-    visibility: visible;
+  opacity: 1;
+  visibility: visible;
 }
 
-/* Descripcion para el carrusel/slider*/
 .contenido {
-    width: 60%;
-    padding: 20px;
-    background-color: rgba(90, 90, 90, 0.65);
-    border: 2px solid white;
-    border-radius: 22px;
-    color: white;
+  width: 60%;
+  padding: 20px;
+  color: white;
+  background: rgba(90, 90, 90, 0.65);
+  border: 2px solid white;
+  border-radius: 22px;
 }
 
 .contenido h2 {
-    font-size: 28px;
-    color: #d7c58b;
-    text-align: center;
+  color: #d7c58b;
+  font-size: 28px;
 }
 
 .contenido p {
-    font-size: 17px;
-    line-height: 1.5;
+  font-size: 17px;
+  line-height: 1.5;
 }
 
-/* IMÁGENES */
 .tarjeta img {
-    width: 230px;
-    height: 230px;
-    object-fit: contain;
-    border: 2px solid white;
-    border-radius: 18px;
+  width: 230px;
+  height: 230px;
+  object-fit: contain;
+  border: 2px solid white;
+  border-radius: 18px;
 }
 
-/* Boton para en slider */
 .boton {
-    display: inline-block;
-    padding: 9px 18px;
-    border: 2px solid white;
-    border-radius: 25px;
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
+  display: inline-block;
+  padding: 9px 18px;
+  color: white;
+  border: 2px solid white;
+  border-radius: 25px;
+  font-weight: bold;
+  text-decoration: none;
 }
 
 .boton:hover {
-    background-color: white;
-    color: #555;
+  color: #555;
+  background: white;
 }
 
-/* indica como seran las posisciones dentro del sitio */
 .indicadores {
-    position: absolute;
-    bottom: 12px;
-    right: 20px;
-    display: flex;
-    gap: 8px;
-    z-index: 5;
+  position: absolute;
+  right: 20px;
+  bottom: 12px;
+  z-index: 5;
+  display: flex;
+  gap: 8px;
 }
 
 .punto {
-    width: 13px;
-    height: 13px;
-    border-radius: 50%;
-    border: 2px solid white;
-    background-color: #888;
-    cursor: pointer;
+  width: 17px;
+  height: 17px;
+  padding: 0;
+  background: #888;
+  border: 2px solid white;
+  border-radius: 50%;
+  cursor: pointer;
 }
 
 .punto.activo {
-    background-color: black;
+  background: black;
 }
 
-/* Adaptativo para el celular que es como objetivo realizar eso*/
-@media (max-width: 650px) {
-
-    .carrusel {
-        height: 460px;
-    }
-
-    .tarjeta {
-        flex-direction: column;
-        justify-content: center;
-        gap: 10px;
-        padding: 15px 10px 40px;
-    }
-
-    .contenido {
-        width: 85%;
-        padding: 12px;
-    }
-
-    .contenido h2 {
-        font-size: 21px;
-    }
-
-    .contenido p {
-        font-size: 20px;
-    }
-
-    .tarjeta img {
-        width: 110px;
-        height: 110px;
-    }
-}
-
-/* Aqui le ponemos estilos a la lista*/
-.lista-historia {
-    width: 85%;
-    max-width: 1100px;
-    margin: 60px auto;
-    padding: 35px 50px;
-    background: rgba(230, 220, 195, 0.90);
-    border: 3px solid #B9A77F;
-    border-radius: 20px;
-    color: #333;
-    font-family: 'Dancing Script', cursive;
-    font-size: 23px;
-    line-height: 1.7;
-}
-
-.lista-historia li {
-    margin-bottom: 18px;
-}
-
-@media (max-width: 650px) {
-    .lista-historia {
-        width: 90%;
-        padding: 20px;
-        font-size: 19px;
-    }
-}
- /* Aquí pondremos la parte de la descripcion arriba de la lista...*/
+/* Globo de texto e historia */
 .globo {
   position: relative;
-  max-width: 700px;
+  width: min(700px, calc(100% - 30px));
   margin: 30px auto;
   padding: 24px;
   background: #fffdf8;
@@ -231,7 +169,6 @@ h3 {
 }
 
 .globo::after {
-  content: "";
   position: absolute;
   bottom: -14px;
   left: 50px;
@@ -240,6 +177,7 @@ h3 {
   background: #fffdf8;
   border-right: 2px solid #c69b5b;
   border-bottom: 2px solid #c69b5b;
+  content: "";
   transform: rotate(45deg);
 }
 
@@ -257,125 +195,92 @@ h3 {
   line-height: 1.7;
 }
 
-.marco {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 30px;
-  max-width: 950px;
-  margin: 20px auto;
-  padding: 28px;
-  background: #c9c6c2;
-  border: 2px solid white;
-  border-radius: 24px;
-}
-
-.informacion {
-  flex: 1;
-  padding: 22px;
-  color: white;
-  background: #858585;
-  border: 2px solid white;
-  border-radius: 22px;
-}
-
-.informacion h3 {
-  color: #f1dc89;
-  text-align: center;
-}
-
-.informacion p {
-  line-height: 1.6;
-}
-
-.informacion a {
-  display: inline-block;
-  padding: 10px 16px;
-  color: white;
-  text-decoration: none;
-  border: 2px solid white;
-  border-radius: 24px;
-}
-
-.imagen-ovalada {
-  width: 200px;
-  height: 320px;
-  object-fit: cover;
-  border-radius: 70%;
-}
-
-@media (max-width: 600px) {
-  .marco {
-    flex-direction: column;
-  }
-}
-
-.lista-personas {
-  display: flex;
-  flex-direction: column;
-  gap: 30px;
-  width: min(90%, 1000px);
-  margin: 0 auto; /* Centra la lista */
-}
-
-.persona {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 30px;
-  padding: 24px;
-  background: #c9c6c2;
-  border: 2px solid white;
+.lista-historia {
+  width: min(1100px, calc(100% - 30px));
+  margin: 60px auto;
+  padding: 35px 50px;
+  color: #333;
+  background: rgba(230, 220, 195, 0.9);
+  border: 3px solid #b9a77f;
   border-radius: 20px;
+  font-family: "Dancing Script", cursive;
+  font-size: 23px;
+  line-height: 1.7;
 }
 
-.informacion {
-  flex: 1;
-  padding: 20px;
-  color: white;
-  background: #858585;
-  border-radius: 20px;
+.lista-historia li {
+  margin-bottom: 18px;
 }
 
-.persona img {
-  width: 220px;
-  height: 300px;
-  object-fit: cover;
-  border-radius: 50%;
+/* Imágenes del convento */
+marquee img {
+  width: 300px;
+  height: 200px;
+  object-fit: contain;
 }
 
-audio {
-  width: 100%;
-  margin-top: 12px;
-}
-
-@media (max-width: 650px) {
-  .persona {
-    flex-direction: column;
-  }
-}
+/* Audio e imágenes de los instrumentos */
 .fila-multimedia {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: space-around;
+  flex-wrap: wrap;
   gap: 20px;
   width: 100%;
+  padding: 10px;
 }
 
 .fila-multimedia img {
-  max-width: 300px;
+  width: min(300px, 30%);
   height: auto;
 }
 
 .fila-multimedia audio {
-  width: 300px;
+  width: min(300px, 100%);
 }
 
+.texto-instrumentos {
+  flex: 1 1 220px;
+  color: #704214;
+  text-align: center;
+}
+
+.texto-instrumentos h2 {
+  margin-bottom: 8px;
+}
+
+.texto-instrumentos p {
+  margin-top: 0;
+}
+
+/* Botones a otros archivos o páginas */
+.botones-archivos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.boton-archivo {
+  display: inline-block;
+  padding: 10px 18px;
+  color: white;
+  background: #80552b;
+  border: 2px solid #80552b;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.boton-archivo:hover {
+  background: #5f3d1d;
+}
+
+/* Videos */
 .videos {
   display: flex;
-  flex-wrap: wrap;
   justify-content: center;
   align-items: flex-start;
+  flex-wrap: wrap;
   gap: 30px;
 }
 
@@ -391,7 +296,6 @@ audio {
 
 .tarjeta-video h2 {
   margin-top: 0;
-  text-align: center;
   font-size: 1.4rem;
 }
 
@@ -401,38 +305,30 @@ audio {
   height: auto;
   border-radius: 12px;
 }
-.texto-instrumentos {
-  flex: 1;
-  text-align: center;
-  color: #704214;
+
+/* Pergamino */
+.pergamino {
+  width: min(800px, calc(100% - 30px));
+  min-height: 300px;
+  margin: 30px auto;
+  padding: 80px 100px;
+  color: #4b2b12;
+  background: url("../image/per.png") center / 100% 100% no-repeat;
+  font-family: Georgia, serif;
+  line-height: 1.7;
 }
 
-.texto-instrumentos h2 {
-  margin-bottom: 8px;
+.pergamino p {
+  margin: 0 0 16px;
 }
 
-.texto-instrumentos p {
-  margin-top: 0;
-}
-.boton-archivo {
-  display: inline-block;
-  padding: 10px 18px;
-  color: white;
-  background-color: #80552b;
-  border: 2px solid #80552b;
-  border-radius: 10px;
-  text-decoration: none;
-}
-
-.boton-archivo:hover {
-  background-color: #5f3d1d;
-}
-
+/* Línea del tiempo con efecto de libro */
 .marquesina-coro {
-  width: min(900px, 90%);
+  width: min(900px, 95%);
   margin: 40px auto;
   text-align: center;
 }
+
 .ventana-eventos {
   position: relative;
   width: min(900px, 95%);
@@ -443,16 +339,6 @@ audio {
   background: #d0ccc7;
   border: 2px solid white;
   border-radius: 18px;
-  box-sizing: border-box;
-}
-
-.evento-coro img {
-  display: block;
-  max-width: 100%;
-  max-height: 100%;
-  width: auto;
-  height: auto;
-  object-fit: contain;
 }
 
 .pista-eventos {
@@ -469,7 +355,6 @@ audio {
   padding: 20px;
   background: #f5ead4;
   border-radius: 16px;
-  box-sizing: border-box;
   opacity: 0;
   visibility: hidden;
   transform-origin: left center;
@@ -477,12 +362,19 @@ audio {
 }
 
 .evento-coro.activo {
+  z-index: 2;
   opacity: 1;
   visibility: visible;
-  z-index: 2;
 }
 
-
+.evento-coro img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
 
 .evento-coro.girar-siguiente {
   z-index: 3;
@@ -495,23 +387,13 @@ audio {
 }
 
 @keyframes pasarSiguiente {
-  from {
-    transform: rotateY(0);
-  }
-
-  to {
-    transform: rotateY(-180deg);
-  }
+  from { transform: rotateY(0); }
+  to { transform: rotateY(-180deg); }
 }
 
 @keyframes pasarAnterior {
-  from {
-    transform: rotateY(-180deg);
-  }
-
-  to {
-    transform: rotateY(0);
-  }
+  from { transform: rotateY(-180deg); }
+  to { transform: rotateY(0); }
 }
 
 .navegacion-tiempo {
@@ -536,57 +418,82 @@ audio {
   background: #a1743d;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .evento-coro.girar-siguiente,
-  .evento-coro.girar-anterior {
-    animation-duration: 0.01ms;
-  }
-}
+/* Pie de página */
 .pie-pagina {
   margin-top: 50px;
   padding: 25px 15px;
-  text-align: center;
-  color: white;
-  background: #FFFFF0;
-  border-top: 4px solid #c69b5b;
-}
-.pergamino {
-  width: min(800px, 90%);
-  min-height: 300px;
-  margin: 30px auto;
-  padding: 80px 100px;
-  box-sizing: border-box;
-
-  background-image: url("../image/per.png");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: 100% 100%;
-
   color: #4b2b12;
-  font-family: Georgia, serif;
-  line-height: 1.7;
+  background: #fffff0;
+  border-top: 4px solid #c69b5b;
+  text-align: center;
 }
 
-.pergamino p {
-  margin: 0 0 16px;
-}
-
-@media (max-width: 600px) {
-  .pergamino {
-    padding: 55px 35px;
+/* Adaptación para celular */
+@media (max-width: 650px) {
+  body {
+    background-attachment: scroll;
   }
-}
-.evento-coro img {
-  max-width: 100%;
-  max-height: 100%;
-  width: auto;
-  height: auto;
-  object-fit: contain;
-}
 
-@media (max-width: 600px) {
+  /* Ocultar los logos grandes para que no cubran el título */
+  .logo-izq,
+  .logo-der {
+    display: none;
+  }
+
+  h1 {
+    margin: 20px 10px;
+    font-size: clamp(30px, 9vw, 42px);
+    line-height: 1.15;
+  }
+
+  h2 {
+    margin: 12px 8px;
+    font-size: clamp(22px, 6vw, 30px);
+    line-height: 1.2;
+  }
+
+  h3 {
+    font-size: clamp(20px, 5vw, 27px);
+  }
+
+  .carrusel {
+    width: calc(100% - 20px);
+    height: 460px;
+    margin: 25px auto;
+  }
+
+  .tarjeta {
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 10px 40px;
+  }
+
+  .contenido {
+    width: 90%;
+    padding: 12px;
+  }
+
+  .contenido h2 {
+    font-size: 21px;
+  }
+
+  .contenido p {
+    font-size: 16px;
+  }
+
+  .tarjeta img {
+    width: 110px;
+    height: 110px;
+  }
+
+  .lista-historia {
+    padding: 22px 18px;
+    font-size: 19px;
+  }
+
   .ventana-eventos {
-    width: 95%;
+    width: 100%;
     aspect-ratio: 4 / 3;
   }
 
@@ -594,154 +501,33 @@ audio {
     padding: 10px;
   }
 
-  .evento-coro img {
-    max-width: 100%;
-    max-height: 100%;
-  }
-}
-* {
-  box-sizing: border-box;
-}
-
-@media (max-width: 650px) {
-  body {
-    overflow-x: hidden;
-  }
-
-  /* Logos del encabezado */
-  .logo-izq,
-  .logo-der {
-    position: absolute;
-    top: 8px;
-    width: 65px;
-    height: 80px;
-  }
-
-  .logo-izq {
-    left: 6px;
-  }
-
-  .logo-der {
-    right: 6px;
-  }
-
-  h1 {
-    margin-top: 100px;
-    font-size: clamp(28px, 8vw, 42px);
-  }
-
-  h2 {
-    font-size: clamp(23px, 6vw, 32px);
-  }
-
-  h3 {
-    font-size: clamp(21px, 5vw, 28px);
-  }
-
-  /* Tarjetas y globos */
-  .globo,
-  .marco,
-  .persona,
-  .tarjeta-video {
-    width: calc(100% - 24px);
-    max-width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-    padding: 16px;
-  }
-
-  .lista-historia,
   .pergamino {
-    width: calc(100% - 24px);
-    max-width: 100%;
-    margin: 24px auto;
-    padding: 22px 18px;
-  }
-
-  .marco,
-  .persona {
-    flex-direction: column;
-  }
-
-  .imagen-ovalada,
-  .persona img {
-    max-width: 100%;
-    height: auto;
-  }
-
-  /* Fila de imágenes, texto y audio */
-  .fila-multimedia {
-    flex-wrap: wrap;
-    justify-content: center;
-    padding: 10px;
+    min-height: 0;
+    padding: 45px 25px;
   }
 
   .fila-multimedia > img {
-    width: min(25vw, 100px) !important;
-    height: auto !important;
+    width: min(25vw, 100px);
   }
 
-  .fila-multimedia audio {
-    width: min(100%, 300px);
-  }
-
-  .texto-instrumentos {
-    flex-basis: 100%;
-  }
-
-  /* Videos */
   .videos {
     flex-direction: column;
     align-items: center;
   }
 
   .tarjeta-video {
-    flex: 1 1 100%;
-  }
-
-  /* Marco de las fotos del libro */
-  .ventana-eventos {
-    width: calc(100% - 24px);
-    height: 65vh;
-    min-height: 280px;
-    aspect-ratio: auto;
-  }
-
-  .evento-coro {
-    padding: 10px;
-  }
-
-  .evento-coro img {
+    width: 100%;
     max-width: 100%;
-    max-height: 100%;
-    width: auto;
-    height: auto;
-    object-fit: contain;
+  }
+
+  .botones-archivos {
+    padding: 0 12px;
   }
 }
 
-@media (max-width: 650px) {
-  .logo-izq,
-  .logo-der {
-    top: 8px;
-    width: 48px;
-    height: 65px;
-    object-fit: contain;
-  }
-
-  h1 {
-    margin: 82px 40px 12px;
-    font-size: clamp(28px, 9vw, 38px);
-    line-height: 1.1;
-  }
-
-  h2 {
-    margin: 10px 8px;
-    font-size: clamp(21px, 6vw, 28px);
-    line-height: 1.2;
-  }
-
-  body {
-    overflow-x: hidden;
+@media (prefers-reduced-motion: reduce) {
+  .evento-coro.girar-siguiente,
+  .evento-coro.girar-anterior {
+    animation-duration: 0.01ms;
   }
 }
