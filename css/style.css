@@ -576,3 +576,26 @@ audio {
     padding: 55px 35px;
   }
 }
+.evento-coro img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .ventana-eventos {
+    width: 95%;
+    aspect-ratio: 4 / 3;
+  }
+
+  .evento-coro {
+    padding: 10px;
+  }
+
+  .evento-coro img {
+    max-width: 100%;
+    max-height: 100%;
+  }
+}
