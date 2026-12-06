@@ -649,3 +649,86 @@ marquee img {
     clear: both;
   }
 }
+.formulario-coro {
+  width: min(600px, calc(100% - 30px));
+  margin: 40px auto;
+  padding: 30px;
+  color: #482d19;
+  background: #fff8e9;
+  border: 3px double #bd9855;
+  border-radius: 22px;
+  box-shadow: 0 8px 24px rgba(65, 38, 12, 0.2);
+  font-family: Georgia, serif;
+}
+
+.adorno-sacro {
+  color: #a47b36;
+  text-align: center;
+  font-size: 25px;
+}
+
+.formulario-coro h2 {
+  margin: 12px 0;
+  color: #643c20;
+  font-family: Georgia, serif;
+  font-size: clamp(23px, 5vw, 32px);
+  line-height: 1.25;
+  text-align: center;
+}
+
+.intro-coro {
+  text-align: center;
+  line-height: 1.6;
+}
+
+.formulario-coro form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.formulario-coro label {
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+.formulario-coro input,
+.formulario-coro textarea {
+  width: 100%;
+  padding: 12px;
+  color: #382619;
+  background: #fffdf8;
+  border: 1px solid #bd9855;
+  border-radius: 9px;
+  font: inherit;
+}
+
+.formulario-coro textarea {
+  resize: vertical;
+}
+
+.formulario-coro button {
+  margin-top: 15px;
+  padding: 13px;
+  color: white;
+  background: #704214;
+  border: 0;
+  border-radius: 25px;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.formulario-coro button:hover {
+  background: #986b32;
+}
+
+.numero-coro {
+  margin: 20px 0 0;
+  text-align: center;
+}
+
+.numero-coro a {
+  color: #704214;
+  font-weight: bold;
+}

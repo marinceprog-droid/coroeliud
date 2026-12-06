@@ -48,3 +48,27 @@ puntos.forEach(function(punto, indice) {
     });
 
 });
+const numeroWhatsApp = "522214335736";
+
+document.querySelector("#numeroVisible").textContent = "+" + numeroWhatsApp;
+document.querySelector("#enlaceWhatsApp").href =
+  "https://wa.me/" + numeroWhatsApp;
+
+document.querySelector("#formularioWhatsApp").addEventListener("submit", (evento) => {
+  evento.preventDefault();
+
+  const nombre = document.querySelector("#nombre").value.trim();
+  const correo = document.querySelector("#correo").value.trim();
+  const telefono = document.querySelector("#telefono").value.trim();
+  const motivo = document.querySelector("#motivo").value.trim();
+
+  const mensaje =
+    `Hola, quiero formar parte de tu coro.\n\n` +
+    `Nombre: ${nombre}\n` +
+    `Correo: ${correo}\n` +
+    `Teléfono: ${telefono}\n` +
+    `Motivo: ${motivo}`;
+
+  const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(mensaje)}`;
+  window.open(url, "_blank");
+});
